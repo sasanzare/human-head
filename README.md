@@ -2,8 +2,6 @@
 
 Open **index.html** directly in a modern WebGL 2 browser. The file embeds the Three.js renderer, OrbitControls, the Persian Vazirmatn variable font, geometry, lighting, catalogue and credits. It needs no runtime server or internet connection. External links in the credits open only on request.
 
-The interface is Persian and right-to-left. The visual reference is [BuBBliK's Human Head preview](https://uidiscovery.com/motionsites/prompts/p167), which presents a still image and a prompt. The application is an independent implementation. Typography, placement of controls, grouping, colours and interactions reflect the Persian brief and the available data. The mobile layout uses a drawer.
-
 ## Use
 
 - Select the moon or sun beside search to switch between light and dark themes. The atlas starts in light mode and remembers the selection when local storage is available. The wireframe and PNG background follow the theme. Anatomy colours and camera position stay unchanged.
